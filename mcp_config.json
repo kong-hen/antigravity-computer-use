@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "computer-use-cua": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/start-mcp.mjs",
+        "--data-dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

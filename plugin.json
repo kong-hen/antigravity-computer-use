@@ -1,0 +1,17 @@
+{
+  "name": "computer-use",
+  "displayName": "Computer Use",
+  "version": "1.0.0",
+  "description": "Control native macOS and Windows desktop applications through Accessibility / UI Automation. Prefer Antigravity's built-in browser subagent for web tasks.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/kong-hen/antigravity-computer-use",
+  "repository": "https://github.com/konghen02/antigravity-computer-use",
+  "suggestedPrompts": [
+    "检查当前系统桌面自动化权限状态，并列出可控制的桌面应用或窗口",
+    "打开日历或系统设置查看当前界面结构",
+    "查看记事本 / 备忘录（Notes）中的内容"
+  ],
+  "author": {
+    "name": "Antigravity Community"
+  }
+}

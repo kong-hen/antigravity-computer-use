@@ -1,0 +1,11 @@
+{
+  "computer-use-cleanup": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node scripts/turn-ended.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- 10% 留白外框内的高对比度桌面窗口 + 交互光标原创矢量图标（适配深浅色主题） -->
+  <rect x="14" y="20" width="100" height="76" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="5"/>
+  <path d="M14 38H114" stroke="#38BDF8" stroke-width="4"/>
+  <circle cx="29" cy="29" r="3.5" fill="#F87171"/>
+  <circle cx="41" cy="29" r="3.5" fill="#FBBF24"/>
+  <circle cx="53" cy="29" r="3.5" fill="#34D399"/>
+  <!-- 内部辅助功能节点树示意 -->
+  <rect x="26" y="50" width="38" height="10" rx="5" fill="#38BDF8" fill-opacity="0.35" stroke="#38BDF8" stroke-width="2.5"/>
+  <rect x="26" y="68" width="26" height="10" rx="5" fill="#94A3B8" fill-opacity="0.3"/>
+  <!-- 高亮指针光标 -->
+  <path d="M72 52L102 82L87 84L94 102L85 106L78 88L67 97V52Z" fill="#38BDF8" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

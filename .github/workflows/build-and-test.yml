@@ -1,0 +1,48 @@
+name: Build and Test (macOS & Windows)
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Rust (Windows)
+        if: runner.os == 'Windows'
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build native bridge
+        run: node scripts/build.mjs
+
+      - name: Run Rust unit tests (Windows bridge logic)
+        run: cargo test --manifest-path native/windows-bridge/Cargo.toml
+
+      - name: Run doctor checks
+        run: node scripts/doctor.mjs
+
+      - name: Run end-to-end smoke tests
+        run: node tests/smoke-test.mjs
+
+      - name: Upload native bridge artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: computer-use-bridge-${{ runner.os }}
+          path: bin/
